@@ -1,0 +1,11 @@
+{
+  "versionCode": 5,
+  "versionName": "0.4.0",
+  "apk": "quaver-saver-0.4.0.apk",
+  "sha256": "5af83b41f2edd33be7b72c5ab63a8b21e363d9a0c2a1bee1ce37231723261d06",
+  "size": 21842424,
+  "notes": [
+    "Bigger buttons and dials in every menu",
+    "New versions now show up on the home screen"
+  ]
+}
