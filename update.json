@@ -1,11 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.0",
-  "apk": "quaver-saver-0.4.0.apk",
-  "sha256": "5af83b41f2edd33be7b72c5ab63a8b21e363d9a0c2a1bee1ce37231723261d06",
-  "size": 21842424,
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "apk": "quaver-saver-0.5.0.apk",
+  "sha256": "dc04d0e5be05455f08b5ddffdaf7d306fff89ef105afd516f7ac48582551d5eb",
+  "size": 22280854,
   "notes": [
-    "Bigger buttons and dials in every menu",
-    "New versions now show up on the home screen"
+    "All ten effects now work, live and in the song",
+    "Export to WAV, M4A or MIDI, with separate track files",
+    "Preferences menu, and snapping you can switch off",
+    "More time signatures, typed tempo, drag tracks to reorder"
   ]
 }
