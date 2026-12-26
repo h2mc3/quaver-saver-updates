@@ -1,13 +1,18 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5.0",
-  "apk": "quaver-saver-0.5.0.apk",
-  "sha256": "dc04d0e5be05455f08b5ddffdaf7d306fff89ef105afd516f7ac48582551d5eb",
-  "size": 22280854,
+  "versionCode": 7,
+  "versionName": "0.6.0",
+  "apk": "quaver-saver-0.6.0.apk",
+  "sha256": "5bd8a8d39bb47c1f859071058542ad9efa868e344265355227e1b6215432a390",
+  "size": 22524689,
   "notes": [
-    "All ten effects now work, live and in the song",
-    "Export to WAV, M4A or MIDI, with separate track files",
-    "Preferences menu, and snapping you can switch off",
-    "More time signatures, typed tempo, drag tracks to reorder"
+    "Fade regions in and out, and set each one's volume",
+    "Loop recording keeps every take so you can pick the best",
+    "Import audio files from your phone",
+    "Select several regions and move them together",
+    "Name song sections like verse and chorus",
+    "Change tempo and time signature partway through a song",
+    "Mastering styles and effects on the main mix",
+    "Echoes that stay on the beat, and ducking under the kick",
+    "Play with a USB or Bluetooth MIDI keyboard"
   ]
 }
