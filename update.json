@@ -1,10 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "0.15.0",
-  "apk": "quaver-saver-0.15.0.apk",
-  "sha256": "eb6232df84a7c28d4d83dbd69918c70922e42a0bc3200f52bf80f216f21bcfa1",
-  "size": 34671485,
+  "versionCode": 17,
+  "versionName": "0.16.0",
+  "apk": "quaver-saver-0.16.0.apk",
+  "sha256": "28aa5359c822dad403371e6a13c1bb78bed05514244c18a4f18795a97e7b0ca3",
+  "size": 34687865,
   "notes": [
-    "Key finder: tap Find the key in the song's settings or a vocal's Tune panel, and it listens to your song and suggests the three likeliest keys"
+    "Noise cleanup: select a recording and tap Clean up to turn down hiss, hum and fan noise",
+    "Tap a sample to hear it before you choose it for a pad"
   ]
 }
