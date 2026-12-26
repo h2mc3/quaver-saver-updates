@@ -1,0 +1,13 @@
+{
+  "versionCode": 5,
+  "versionName": "0.4.0",
+  "apk": "phone-share-0.4.0.apk",
+  "sha256": "9a305e145b97da48bee28eb426b24106a7b7d02674027017dad930f71b42fd4e",
+  "size": 20718462,
+  "notes": [
+    "Works while AdGuard or another VPN is on",
+    "Updates from inside the app",
+    "Says why when mobile data isn't working",
+    "Much smaller download"
+  ]
+}
