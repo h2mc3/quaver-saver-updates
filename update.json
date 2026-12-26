@@ -1,13 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "0.14.0",
-  "apk": "quaver-saver-0.14.0.apk",
-  "sha256": "decbd3595baba62680bd5c5f58ea2771dc7003b7413d5f0f2e8ef2ad4e67c765",
-  "size": 34655101,
+  "versionCode": 16,
+  "versionName": "0.15.0",
+  "apk": "quaver-saver-0.15.0.apk",
+  "sha256": "eb6232df84a7c28d4d83dbd69918c70922e42a0bc3200f52bf80f216f21bcfa1",
+  "size": 34671485,
   "notes": [
-    "Harmonies: add backing voices made from your own take, in the song's key. Look in a vocal's Tune menu",
-    "Six voices to choose from: 3rd, 5th and octave above; 3rd, 4th and octave below",
-    "New icon",
-    "Notes you move by hand start more cleanly"
+    "Key finder: tap Find the key in the song's settings or a vocal's Tune panel, and it listens to your song and suggests the three likeliest keys"
   ]
 }
