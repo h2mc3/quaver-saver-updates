@@ -1,12 +1,13 @@
 {
-  "versionCode": 14,
-  "versionName": "0.13.0",
-  "apk": "quaver-saver-0.13.0.apk",
-  "sha256": "a2a372898aa4eb3d5fdeca565ca893b685ee155ffda7d791b932cebdd4387b7a",
-  "size": 34631887,
+  "versionCode": 15,
+  "versionName": "0.14.0",
+  "apk": "quaver-saver-0.14.0.apk",
+  "sha256": "decbd3595baba62680bd5c5f58ea2771dc7003b7413d5f0f2e8ef2ad4e67c765",
+  "size": 34655101,
   "notes": [
-    "Record from USB audio interfaces, including PreSonus AudioBox and Focusrite Scarlett",
-    "Choose which input to record, or two at once in stereo",
-    "Plug an interface in and it's used straight away. Unplugging it ends the take and keeps it"
+    "Harmonies: add backing voices made from your own take, in the song's key. Look in a vocal's Tune menu",
+    "Six voices to choose from: 3rd, 5th and octave above; 3rd, 4th and octave below",
+    "New icon",
+    "Notes you move by hand start more cleanly"
   ]
 }
