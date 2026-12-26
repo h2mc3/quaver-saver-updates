@@ -1,13 +1,11 @@
 {
-  "versionCode": 9,
-  "versionName": "0.8.0",
-  "apk": "quaver-saver-0.8.0.apk",
-  "sha256": "c0df40fcf9de6bb7fcc0e11e279b87560c711d2f41f9c80a4d4abab320c29fcb",
-  "size": 22378223,
+  "versionCode": 10,
+  "versionName": "0.9.0",
+  "apk": "quaver-saver-0.9.0.apk",
+  "sha256": "34cbffdbca400cbdeea643027d2fe0a8839488a08d79ab51a077fa6955ffe3c7",
+  "size": 22633427,
   "notes": [
-    "The phone's notification bar stays hidden while the app is open, so nothing overlaps it",
-    "Sampler: edit pad parts on a step grid",
-    "Sampler: send a piece of a recording to a pad, or chop one sound across all 16",
-    "Looper: add your own loops, matched to your song's tempo"
+    "Pitch correction works: pull recorded vocals into your song's key, from gentle to hard",
+    "Formant makes a voice deeper or brighter without changing the notes"
   ]
 }
