@@ -1,12 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "0.19.0",
-  "apk": "quaver-saver-0.19.0.apk",
-  "sha256": "41719e9aae2ceb065336791c468b839979727dc2bda7f83d24c1a61b00dc4bb1",
-  "size": 35380621,
+  "versionCode": 22,
+  "versionName": "0.19.1",
+  "apk": "quaver-saver-0.19.1.apk",
+  "sha256": "958407708b8090e305b554b0b5adb0e0c79b1229780ac9baaccbc17c9c7f5121",
+  "size": 35413385,
   "notes": [
-    "Play any sound across the keyboard, such as an 808 bassline. It finds the sound's own note for you",
-    "Drum machines can have up to 16 lines: add extra toms, cymbals or anything else, and remove lines you don't need",
-    "The sound picker can list sounds by type, across all your packs"
+    "Pick a type, such as Tom, and see every sound of that type and nothing else",
+    "Sound menus can't be swiped away by accident any more. Done keeps your choice and Cancel puts the old sound back",
+    "Tap a sound to swap it in at once, even while the song plays"
   ]
 }
