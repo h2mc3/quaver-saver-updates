@@ -1,13 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "0.7.0",
-  "apk": "quaver-saver-0.7.0.apk",
-  "sha256": "a309434e717b82205b4711ee0cdeb0017ea3f3634aa40cdcfb3131f6e78be6c3",
-  "size": 22301439,
+  "versionCode": 9,
+  "versionName": "0.8.0",
+  "apk": "quaver-saver-0.8.0.apk",
+  "sha256": "c0df40fcf9de6bb7fcc0e11e279b87560c711d2f41f9c80a4d4abab320c29fcb",
+  "size": 22378223,
   "notes": [
-    "The sampler makes sound: 16 pads with built-in sounds and four kits, or load your own files",
-    "The looper makes sound: four packs of loops that follow your song's key and tempo, and change on the bar",
-    "Record a looper performance straight into the song, or add four bars at a time",
-    "MIDI pad controllers play the sampler"
+    "The phone's notification bar stays hidden while the app is open, so nothing overlaps it",
+    "Sampler: edit pad parts on a step grid",
+    "Sampler: send a piece of a recording to a pad, or chop one sound across all 16",
+    "Looper: add your own loops, matched to your song's tempo"
   ]
 }
