@@ -1,11 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5.0",
-  "apk": "notspot-0.5.0.apk",
-  "sha256": "0bc2fd153542b2e2d576c09b3a648d844ff13b950c05a8926b4d54109e4c35b2",
-  "size": 20718458,
+  "versionCode": 7,
+  "versionName": "0.5.1",
+  "apk": "notspot-0.5.1.apk",
+  "sha256": "8cc0396a804285ade9fb281efc188c6da1b8512eb82d135a1605b4a722c508e7",
+  "size": 20720854,
   "notes": [
-    "Phone Share is now called NotSpot",
-    "The Wi-Fi name changed too, so scan the code once more to join"
+    "New icon: meet Spot"
   ]
 }
