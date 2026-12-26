@@ -1,13 +1,13 @@
 {
-  "versionCode": 18,
-  "versionName": "0.16.1",
-  "apk": "quaver-saver-0.16.1.apk",
-  "sha256": "201215138e51866c71e46299ec47656cdfae3ee3656aec0f15cc010c0a853be5",
-  "size": 34704249,
+  "versionCode": 19,
+  "versionName": "0.17.0",
+  "apk": "quaver-saver-0.17.0.apk",
+  "sha256": "54959839c13d406bd626525945cc02f667467cb061740a6f1c68fe9993ff6095",
+  "size": 34787053,
   "notes": [
-    "Fixed a crash when zooming all the way in on long songs, and undo no longer loses a take while you're recording",
-    "Recording after listening to one sung note no longer stops early",
-    "Mixer faders have room when the phone is sideways, and large text fits",
-    "Messages now show above open menus"
+    "Tuner for guitar, bass, ukulele and voice, in the Record tools and song settings",
+    "Chord helper: on an instrument's Play page, tap chords that fit your key to build a progression",
+    "Vocal doubler: one switch on the Tune page adds a copy on each side",
+    "Backups: save a whole song with its recordings from Export, and open it again from the home screen"
   ]
 }
