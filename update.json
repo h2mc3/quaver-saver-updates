@@ -1,11 +1,13 @@
 {
-  "versionCode": 17,
-  "versionName": "0.16.0",
-  "apk": "quaver-saver-0.16.0.apk",
-  "sha256": "28aa5359c822dad403371e6a13c1bb78bed05514244c18a4f18795a97e7b0ca3",
-  "size": 34687865,
+  "versionCode": 18,
+  "versionName": "0.16.1",
+  "apk": "quaver-saver-0.16.1.apk",
+  "sha256": "201215138e51866c71e46299ec47656cdfae3ee3656aec0f15cc010c0a853be5",
+  "size": 34704249,
   "notes": [
-    "Noise cleanup: select a recording and tap Clean up to turn down hiss, hum and fan noise",
-    "Tap a sample to hear it before you choose it for a pad"
+    "Fixed a crash when zooming all the way in on long songs, and undo no longer loses a take while you're recording",
+    "Recording after listening to one sung note no longer stops early",
+    "Mixer faders have room when the phone is sideways, and large text fits",
+    "Messages now show above open menus"
   ]
 }
