@@ -1,12 +1,12 @@
 {
-  "versionCode": 22,
-  "versionName": "0.19.1",
-  "apk": "quaver-saver-0.19.1.apk",
-  "sha256": "958407708b8090e305b554b0b5adb0e0c79b1229780ac9baaccbc17c9c7f5121",
-  "size": 35413385,
+  "versionCode": 23,
+  "versionName": "0.20.0",
+  "apk": "quaver-saver-0.20.0.apk",
+  "sha256": "676afdce263976754a10f3759bb92aa677d426ee6a9c99cdff85117fe978aeb4",
+  "size": 35429769,
   "notes": [
-    "Pick a type, such as Tom, and see every sound of that type and nothing else",
-    "Sound menus can't be swiped away by accident any more. Done keeps your choice and Cancel puts the old sound back",
-    "Tap a sound to swap it in at once, even while the song plays"
+    "Save the drum machine as your own kit, with sounds from any pack, and use it in every song",
+    "No menu can be swiped away by accident any more",
+    "The update file is deleted as soon as the updated app opens"
   ]
 }
