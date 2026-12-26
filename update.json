@@ -1,18 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "0.6.0",
-  "apk": "quaver-saver-0.6.0.apk",
-  "sha256": "5bd8a8d39bb47c1f859071058542ad9efa868e344265355227e1b6215432a390",
-  "size": 22524689,
+  "versionCode": 8,
+  "versionName": "0.7.0",
+  "apk": "quaver-saver-0.7.0.apk",
+  "sha256": "a309434e717b82205b4711ee0cdeb0017ea3f3634aa40cdcfb3131f6e78be6c3",
+  "size": 22301439,
   "notes": [
-    "Fade regions in and out, and set each one's volume",
-    "Loop recording keeps every take so you can pick the best",
-    "Import audio files from your phone",
-    "Select several regions and move them together",
-    "Name song sections like verse and chorus",
-    "Change tempo and time signature partway through a song",
-    "Mastering styles and effects on the main mix",
-    "Echoes that stay on the beat, and ducking under the kick",
-    "Play with a USB or Bluetooth MIDI keyboard"
+    "The sampler makes sound: 16 pads with built-in sounds and four kits, or load your own files",
+    "The looper makes sound: four packs of loops that follow your song's key and tempo, and change on the bar",
+    "Record a looper performance straight into the song, or add four bars at a time",
+    "MIDI pad controllers play the sampler"
   ]
 }
