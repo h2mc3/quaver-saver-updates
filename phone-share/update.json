@@ -1,10 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "0.5.1",
-  "apk": "notspot-0.5.1.apk",
-  "sha256": "8cc0396a804285ade9fb281efc188c6da1b8512eb82d135a1605b4a722c508e7",
-  "size": 20720854,
+  "versionCode": 8,
+  "versionName": "0.5.2",
+  "apk": "notspot-0.5.2.apk",
+  "sha256": "0717c00cdd148d2092160f6b39a6065b6e2e4ea06bc78d785d1f318055735a3e",
+  "size": 20720886,
   "notes": [
-    "New icon: meet Spot"
+    "Spot's eyes now match",
+    "The data limit stops sharing more exactly"
   ]
 }
