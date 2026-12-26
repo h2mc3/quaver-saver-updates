@@ -1,13 +1,12 @@
 {
-  "versionCode": 19,
-  "versionName": "0.17.0",
-  "apk": "quaver-saver-0.17.0.apk",
-  "sha256": "54959839c13d406bd626525945cc02f667467cb061740a6f1c68fe9993ff6095",
-  "size": 34787053,
+  "versionCode": 20,
+  "versionName": "0.18.0",
+  "apk": "quaver-saver-0.18.0.apk",
+  "sha256": "56d73f6ee1b0380a1b109016670cd42a016a4b2d6c8522568b7d2e186fd73b44",
+  "size": 35308093,
   "notes": [
-    "Tuner for guitar, bass, ukulele and voice, in the Record tools and song settings",
-    "Chord helper: on an instrument's Play page, tap chords that fit your key to build a progression",
-    "Vocal doubler: one switch on the Tune page adds a copy on each side",
-    "Backups: save a whole song with its recordings from Export, and open it again from the home screen"
+    "Add your own instrument packs: a zip, a RAR in parts, a folder or loose sounds",
+    "Packs are sorted into drum kits and sampler pads for you",
+    "Change the sound, level and pitch of any drum machine row"
   ]
 }
