@@ -1,11 +1,12 @@
 {
-  "versionCode": 10,
-  "versionName": "0.9.0",
-  "apk": "quaver-saver-0.9.0.apk",
-  "sha256": "34cbffdbca400cbdeea643027d2fe0a8839488a08d79ab51a077fa6955ffe3c7",
-  "size": 22633427,
+  "versionCode": 11,
+  "versionName": "0.10.0",
+  "apk": "quaver-saver-0.10.0.apk",
+  "sha256": "a7d779fe011f1a3351d84fcfb98da03b06d210ccfcc59f11362e3d21628be787",
+  "size": 22473143,
   "notes": [
-    "Pitch correction works: pull recorded vocals into your song's key, from gentle to hard",
-    "Formant makes a voice deeper or brighter without changing the notes"
+    "Vocal note editor: see each sung note and drag it to another pitch",
+    "Drum and pad grids: choose the step length, from 1/4 to 1/32 and triplets",
+    "Grids, note editors and the timeline follow the time signature, with numbered beats and bar lines"
   ]
 }
