@@ -1,11 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "0.5.2",
-  "apk": "notspot-0.5.2.apk",
-  "sha256": "0717c00cdd148d2092160f6b39a6065b6e2e4ea06bc78d785d1f318055735a3e",
-  "size": 20720886,
+  "versionCode": 9,
+  "versionName": "0.5.3",
+  "apk": "notspot-0.5.3.apk",
+  "sha256": "2cbac6067bcdaa89b77a277d22d0c49bf7820e751addd415996f082d96683047",
+  "size": 20720890,
   "notes": [
-    "Spot's eyes now match",
-    "The data limit stops sharing more exactly"
+    "Rejoin works again after the app's name change"
   ]
 }
