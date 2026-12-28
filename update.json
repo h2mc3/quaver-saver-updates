@@ -1,12 +1,12 @@
 {
-  "versionCode": 23,
-  "versionName": "0.20.0",
-  "apk": "quaver-saver-0.20.0.apk",
-  "sha256": "676afdce263976754a10f3759bb92aa677d426ee6a9c99cdff85117fe978aeb4",
-  "size": 35429769,
+  "versionCode": 24,
+  "versionName": "0.21.0",
+  "apk": "quaver-saver-0.21.0.apk",
+  "sha256": "da855256bcb57998fb956436d94b97f332d931617f20e6daac27fd8e7f59a1cf",
+  "size": 35462541,
   "notes": [
-    "Save the drum machine as your own kit, with sounds from any pack, and use it in every song",
-    "No menu can be swiped away by accident any more",
-    "The update file is deleted as soon as the updated app opens"
+    "Loops from your packs go in the looper, matched to your song by the tempo in their name",
+    "Search every sound by name",
+    "Star your favorite sounds to find them in any song"
   ]
 }
