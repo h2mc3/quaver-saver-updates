@@ -1,12 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "0.21.0",
-  "apk": "quaver-saver-0.21.0.apk",
-  "sha256": "da855256bcb57998fb956436d94b97f332d931617f20e6daac27fd8e7f59a1cf",
-  "size": 35462541,
+  "versionCode": 25,
+  "versionName": "0.22.0",
+  "apk": "quaver-saver-0.22.0.apk",
+  "sha256": "8c2f6bc2d3622e6dc4210dbf0a390d424ac2773f795895e8e5f53b57a2fb1f7c",
+  "size": 35518989,
   "notes": [
-    "Loops from your packs go in the looper, matched to your song by the tempo in their name",
-    "Search every sound by name",
-    "Star your favorite sounds to find them in any song"
+    "New 5-band EQ with five simple sliders and one-tap starting points. Switch between it and the 4-band curve at the top of any EQ",
+    "Speed check, in the song's tempo and key settings: how hard your phone is working and which track is heaviest"
   ]
 }
