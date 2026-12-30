@@ -1,13 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "0.24.1",
-  "apk": "quaver-saver-0.24.1.apk",
-  "sha256": "926be7a3672b45795e5a8bdd3f873c01ee4af97c12ff6375523bb1178ea8bbfc",
-  "size": 35828441,
+  "versionCode": 30,
+  "versionName": "0.25.0",
+  "apk": "quaver-saver-0.25.0.apk",
+  "sha256": "0e7ae3904ee3b1afcbff7d77503de41254b6d20d177322d25f9411645a65bea0",
+  "size": 35893977,
   "notes": [
-    "Beats A to D: change one and every region with that letter follows",
-    "Humanize for drums, pads and keys",
-    "Room for 12 of your own loops in each looper",
-    "Loop names fit properly on small phones"
+    "Templates: six ready made, or save your own from any song",
+    "Import several audio files at once",
+    "A button that fits the whole song on screen, and takes you back",
+    "Splitting can no longer leave a sliver too small to use"
   ]
 }
