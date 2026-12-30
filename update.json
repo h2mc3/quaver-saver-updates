@@ -1,11 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "0.22.0",
-  "apk": "quaver-saver-0.22.0.apk",
-  "sha256": "8c2f6bc2d3622e6dc4210dbf0a390d424ac2773f795895e8e5f53b57a2fb1f7c",
-  "size": 35518989,
+  "versionCode": 26,
+  "versionName": "0.22.1",
+  "apk": "quaver-saver-0.22.1.apk",
+  "sha256": "1031c5cc5d7ae26bad026813d2a9e1b81e8b1aa4eaa64f53b41814597706309a",
+  "size": 35710981,
   "notes": [
-    "New 5-band EQ with five simple sliders and one-tap starting points. Switch between it and the 4-band curve at the top of any EQ",
-    "Speed check, in the song's tempo and key settings: how hard your phone is working and which track is heaviest"
+    "New icon and logo: a metal Q with a neon cyan and magenta note"
   ]
 }
