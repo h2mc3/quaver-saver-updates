@@ -1,12 +1,13 @@
 {
-  "versionCode": 31,
-  "versionName": "0.26.0",
-  "apk": "quaver-saver-0.26.0.apk",
-  "sha256": "1b4efcdad5044d52e338e141b810e7b0b2eb02a120706b19084b8f8fcc0fb6e0",
-  "size": 36038233,
+  "versionCode": 32,
+  "versionName": "0.27.0",
+  "apk": "quaver-saver-0.27.0.apk",
+  "sha256": "ff98f35c507e31c6be4dd9a058e385238c84e6040a1efa3c1609fcec797e2248",
+  "size": 36138249,
   "notes": [
-    "Track groups: put several tracks under one fader with one set of effects",
-    "Chord track: lay out your song's chords along the timeline, see their notes on the keys, and turn them into a part",
-    "Loudness meter: check the whole song against Spotify, YouTube or Apple Music, and set the level with one tap"
+    "Record the app itself onto a sampler pad: part of the song, chosen tracks, or whatever you play live",
+    "Edit history: hold Undo to see every change and jump back to any moment",
+    "Lyrics page: write your words, sing from them, and tap lines in time so they light up as the song plays",
+    "Songs on your home screen: hold the app's icon for the latest ones, or pin any song"
   ]
 }
