@@ -1,11 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "0.28.0",
-  "apk": "quaver-saver-0.28.0.apk",
-  "sha256": "29884cae4a9466d51b80a4dc54fe304c46172395fe914f8eb3c8cbae49dc048b",
-  "size": 40585186,
+  "versionCode": 34,
+  "versionName": "0.29.0",
+  "apk": "quaver-saver-0.29.0.apk",
+  "sha256": "b99558f56beb075162f4344d312f1da307322079df84e27ad1ff93464fdef200",
+  "size": 40997764,
   "notes": [
-    "Split any recording or imported song into stems: vocals, drums, bass and everything else, each on its own track",
-    "Or split it into just vocals and music, for a quick karaoke or a cappella version"
+    "Tempo finder: import a song and match yours to its BPM, with the bars lined up",
+    "Tempos can have decimals, like 87.35"
   ]
 }
