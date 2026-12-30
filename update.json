@@ -1,13 +1,12 @@
 {
-  "versionCode": 27,
-  "versionName": "0.23.0",
-  "apk": "quaver-saver-0.23.0.apk",
-  "sha256": "257c2c2d6a54ecbcfdce4f4bc3b10f09e1804119ff334fdebcedf42f029502a5",
-  "size": 36106244,
+  "versionCode": 28,
+  "versionName": "0.24.0",
+  "apk": "quaver-saver-0.24.0.apk",
+  "sha256": "ceed1132985f34d683538102ee63f9f87fda33159feec99a8604fca6f6267f16",
+  "size": 35828441,
   "notes": [
-    "Freeze a track so your phone has less to do",
-    "Combine the best parts of several takes by swiping",
-    "De-esser for harsh S sounds in vocals",
-    "Save sets of effects and reuse them in any song"
+    "Beats A to D: change one and every region with that letter follows",
+    "Humanize for drums, pads and keys",
+    "Room for 12 of your own loops in each looper"
   ]
 }
