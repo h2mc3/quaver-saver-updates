@@ -1,10 +1,13 @@
 {
-  "versionCode": 26,
-  "versionName": "0.22.1",
-  "apk": "quaver-saver-0.22.1.apk",
-  "sha256": "1031c5cc5d7ae26bad026813d2a9e1b81e8b1aa4eaa64f53b41814597706309a",
-  "size": 35710981,
+  "versionCode": 27,
+  "versionName": "0.23.0",
+  "apk": "quaver-saver-0.23.0.apk",
+  "sha256": "257c2c2d6a54ecbcfdce4f4bc3b10f09e1804119ff334fdebcedf42f029502a5",
+  "size": 36106244,
   "notes": [
-    "New icon and logo: a metal Q with a neon cyan and magenta note"
+    "Freeze a track so your phone has less to do",
+    "Combine the best parts of several takes by swiping",
+    "De-esser for harsh S sounds in vocals",
+    "Save sets of effects and reuse them in any song"
   ]
 }
