@@ -1,11 +1,11 @@
 {
-  "versionCode": 34,
-  "versionName": "0.29.0",
-  "apk": "quaver-saver-0.29.0.apk",
-  "sha256": "b99558f56beb075162f4344d312f1da307322079df84e27ad1ff93464fdef200",
-  "size": 40997764,
+  "versionCode": 35,
+  "versionName": "0.30.0",
+  "apk": "quaver-saver-0.30.0.apk",
+  "sha256": "3665fa7bb8152c3b2310016aa78fc465d6e44f9ba103a0652da2b117761373e3",
+  "size": 40656334,
   "notes": [
-    "Tempo finder: import a song and match yours to its BPM, with the bars lined up",
-    "Tempos can have decimals, like 87.35"
+    "New Visual EQ: drag seven colored points while the sound moves behind them",
+    "It works on tracks, groups and the main mix, and switches from the other two EQs without changing your sound"
   ]
 }
